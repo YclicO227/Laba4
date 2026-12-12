@@ -1,0 +1,88 @@
+@use '../abstracts' as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background-color: $color-surface-alt;
+  border-bottom: $border-thin solid $color-border;
+
+  &__inner {
+    @include container;
+    @include flex(row, space-between, center, space(4));
+
+    min-height: rem(72);
+    position: relative;
+  }
+
+  &__logo {
+    @include flex(row, flex-start, center, space(2));
+
+    border-radius: $radius-sm;
+
+    &:focus-visible {
+      @include focus-ring;
+    }
+  }
+
+  &__mark {
+    @include flex(row, center, center);
+    @include text-style(rem(16), 1, 700);
+
+    width: rem(36);
+    height: rem(36);
+    border-radius: $radius-sm;
+    background-color: $color-accent;
+    color: $color-on-accent;
+  }
+
+  &__brand {
+    @include text-style(rem(20), 1.2, 700);
+
+    color: $color-text;
+  }
+
+  &__actions {
+    @include flex(row, flex-end, center, space(3));
+  }
+
+  &__cta {
+    display: none;
+
+    @include media-up(md) {
+      display: inline-flex;
+    }
+  }
+
+  &__burger {
+    @include flex(column, center, center, rem(5));
+    @include transition(background-color, border-color);
+
+    width: rem(48);
+    height: rem(48);
+    padding: 0;
+    border: $border-thin solid $color-border;
+    border-radius: $radius-sm;
+    background-color: $color-surface;
+    cursor: pointer;
+
+    &:hover {
+      background-color: $color-accent-soft;
+    }
+
+    &:focus-visible {
+      @include focus-ring;
+    }
+
+    @include media-up(md) {
+      display: none;
+    }
+  }
+
+  &__burger-bar {
+    width: rem(20);
+    height: rem(2);
+    background-color: $color-text;
+    border-radius: $radius-pill;
+  }
+}

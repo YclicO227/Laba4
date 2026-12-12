@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Submit Application | DevHire</title>
+  <meta name="description" content="Apply directly to startup engineering teams on DevHire with automatic local draft saving.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <%- include('partials/header', { active: 'apply' }) %>
+
+  <main class="page-main" id="main">
+    <div class="page-container">
+      <header class="page-header">
+        <h1 class="page-header__title" data-i18n="apply.title">Submit Candidate Application</h1>
+        <p class="page-header__subtitle" data-i18n="apply.subtitle">
+          Your application goes directly to the engineering lead. Drafts are saved automatically in your browser.
+        </p>
+      </header>
+
+      <div class="form-layout">
+        <aside class="form-layout__info" aria-label="Application process">
+          <div class="info-box">
+            <span class="badge">Direct Founder Review</span>
+            <h2 class="info-box__title">Transparent Hiring Process</h2>
+            <p class="info-box__text">
+              Every submission is reviewed by a senior engineer on the team. Fields marked with an asterisk (*) are required.
+            </p>
+            <ul class="info-box__list">
+              <li>1. Portfolio &amp; GitHub review (48h)</li>
+              <li>2. 45-minute technical architecture chat</li>
+              <li>3. Transparent written offer</li>
+            </ul>
+          </div>
+        </aside>
+
+        <section class="form-layout__main" aria-labelledby="form-card-title">
+          <h2 class="visually-hidden" id="form-card-title">Candidate Details Form</h2>
+
+          <form
+            class="apply-form"
+            action="http://localhost:3001/applications"
+            method="post"
+            novalidate
+            data-apply-form
+          >
+            <fieldset class="apply-form__fieldset">
+              <legend class="apply-form__legend">Personal Details</legend>
+
+              <div class="apply-form__grid">
+                <div class="input">
+                  <label class="input__label" for="fullName">Full Name *</label>
+                  <input
+                    class="input__field"
+                    id="fullName"
+                    name="fullName"
+                    type="text"
+                    required
+                    minlength="2"
+                    maxlength="60"
+                    autocomplete="name"
+                    placeholder="Oleksandr Yeremenko"
+                    aria-describedby="fullName-error"
+                  >
+                  <p class="input__error" id="fullName-error" data-error-for="fullName"></p>
+                </div>
+
+                <div class="input">
+                  <label class="input__label" for="email">Email Address *</label>
+                  <input
+                    class="input__field"
+                    id="email"
+                    name="email"
+                    type="email"
+                    required
+                    maxlength="80"
+                    autocomplete="email"
+                    placeholder="alex.yeremenko@kpi.ua"
+                    aria-describedby="email-error"
+                  >
+                  <p class="input__error" id="email-error" data-error-for="email"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="apply-form__fieldset">
+              <legend class="apply-form__legend">Engineering Profile</legend>
+
+              <div class="apply-form__grid">
+                <div class="input">
+                  <label class="input__label" for="portfolioUrl">GitHub or Portfolio URL *</label>
+                  <input
+                    class="input__field"
+                    id="portfolioUrl"
+                    name="portfolioUrl"
+                    type="url"
+                    required
+                    pattern="https://.+"
+                    maxlength="140"
+                    autocomplete="url"
+                    placeholder="https://github.com/username"
+                    aria-describedby="portfolioUrl-error"
+                  >
+                  <p class="input__error" id="portfolioUrl-error" data-error-for="portfolioUrl"></p>
+                </div>
+
+                <div class="input">
+                  <label class="input__label" for="experienceYears">Years of Experience (0&ndash;25) *</label>
+                  <input
+                    class="input__field"
+                    id="experienceYears"
+                    name="experienceYears"
+                    type="number"
+                    required
+                    min="0"
+                    max="25"
+                    placeholder="2"
+                    aria-describedby="experienceYears-error"
+                  >
+                  <p class="input__error" id="experienceYears-error" data-error-for="experienceYears"></p>
+                </div>
+              </div>
+
+              <div class="input">
+                <label class="input__label" for="roleId">Target Role *</label>
+                <select
+                  class="input__field"
+                  id="roleId"
+                  name="roleId"
+                  required
+                  aria-describedby="roleId-error"
+                >
+                  <option value="">Select an open position...</option>
+                  <option value="1">Frontend Engineer (SCSS &amp; Modular JS) — LinearFlow</option>
+                  <option value="2">Junior Full-Stack Web Developer — PulseCloud</option>
+                  <option value="3">Product UI/UX Accessibility Engineer — NovaMetrics</option>
+                  <option value="4">Senior Backend Node.js Architect — ShieldOps AI</option>
+                </select>
+                <p class="input__error" id="roleId-error" data-error-for="roleId"></p>
+              </div>
+
+              <div class="input">
+                <label class="input__label" for="coverNote">Short Note to the Engineering Team *</label>
+                <textarea
+                  class="input__field input__field--textarea"
+                  id="coverNote"
+                  name="coverNote"
+                  rows="4"
+                  required
+                  minlength="15"
+                  maxlength="500"
+                  placeholder="Share a web project or architecture challenge you enjoyed solving..."
+                  aria-describedby="coverNote-error"
+                ></textarea>
+                <p class="input__error" id="coverNote-error" data-error-for="coverNote"></p>
+              </div>
+            </fieldset>
+
+            <div class="apply-form__footer">
+              <p class="apply-form__status" role="status" aria-live="polite" data-status></p>
+              <div class="apply-form__buttons">
+                <button class="button button--ghost" type="reset" data-clear-draft>Clear Draft</button>
+                <button class="button button--primary" type="submit" data-i18n="apply.submitBtn">Submit Application</button>
+              </div>
+            </div>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <%- include('partials/footer') %>
+</body>
+</html>

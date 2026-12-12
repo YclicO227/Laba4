@@ -1,0 +1,37 @@
+{
+  "nav": {
+    "home": "Home",
+    "jobs": "Jobs",
+    "details": "Job Details",
+    "apply": "Apply",
+    "postJob": "Post a Job"
+  },
+  "home": {
+    "badge": "540+ Verified Startup Roles · Direct Founders",
+    "title": "Find Engineering Roles at Transparent Product Startups",
+    "lead": "Every listing includes verified salary ranges, modern tech stack tags, and direct engineering team applications — zero recruiter spam.",
+    "exploreBtn": "Explore Open Jobs",
+    "featuredTitle": "Featured Engineering Openings",
+    "viewAllBtn": "View All 32 Roles"
+  },
+  "jobs": {
+    "title": "Browse Startup Engineering Jobs",
+    "subtitle": "Filter open roles by keyword, work mode, seniority, and salary.",
+    "searchLabel": "Keyword search",
+    "searchPlaceholder": "Role, company, or stack...",
+    "modeLabel": "Work mode",
+    "levelLabel": "Seniority",
+    "sortLabel": "Sort by",
+    "applyFilters": "Apply",
+    "resetFilters": "Reset"
+  },
+  "details": {
+    "backLink": "Back to Jobs",
+    "applyCta": "Apply for this Role"
+  },
+  "apply": {
+    "title": "Submit Candidate Application",
+    "subtitle": "Your application goes directly to the engineering lead. Drafts are saved automatically.",
+    "submitBtn": "Submit Application"
+  }
+}

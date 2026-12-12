@@ -1,0 +1,59 @@
+@use '../abstracts' as *;
+
+.footer {
+  background-color: $color-surface-alt;
+  border-top: $border-thin solid $color-border;
+  margin-top: space(10);
+
+  &__inner {
+    @include container;
+    @include flex(column, flex-start, flex-start, space(4));
+
+    padding-block: space(8);
+
+    @include media-up(md) {
+      @include flex(row, space-between, center, space(6));
+    }
+  }
+
+  &__brand {
+    @include flex(column, flex-start, flex-start, space(1));
+  }
+
+  &__title {
+    @include text-style(rem(16), 1.5, 600);
+
+    color: $color-text;
+  }
+
+  &__copy {
+    @include text-style(rem(14), 1.43, 400);
+
+    color: $color-text-muted;
+  }
+
+  &__links {
+    @include flex(column, flex-start, flex-start, space(2));
+
+    @include media-up(md) {
+      @include flex(row, flex-end, center, space(6));
+    }
+  }
+
+  &__link {
+    @include text-style(rem(14), 1.43, 600);
+    @include transition(color);
+
+    color: $color-text-muted;
+    padding-block: space(1);
+    border-radius: $radius-sm;
+
+    &:hover {
+      color: $color-accent;
+    }
+
+    &:focus-visible {
+      @include focus-ring;
+    }
+  }
+}

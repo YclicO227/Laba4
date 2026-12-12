@@ -1,0 +1,103 @@
+@use '../abstracts' as *;
+
+.page-main {
+  flex: 1 0 auto;
+}
+
+.page-container {
+  @include container;
+
+  padding-block: space(6);
+
+  @include media-up(md) {
+    padding-block: space(10);
+  }
+}
+
+.page-header {
+  margin-bottom: space(6);
+
+  @include flex(column, flex-start, flex-start, space(2));
+
+  &__title {
+    @include text-style(rem(28), 1.2, 700);
+
+    @include media-up(lg) {
+      font-size: rem(40);
+    }
+  }
+
+  &__subtitle {
+    @include text-style(rem(16), 1.5, 400);
+
+    color: $color-text-muted;
+    max-width: rem(680);
+  }
+}
+
+// Bonus #9 applied: 12-column responsive flexbox row/col grid with gutters
+.catalog {
+  @include row($gutter-sm);
+
+  @include media-up(md) {
+    @include row($gutter-md);
+  }
+
+  &__item {
+    @include col(12, 12, $gutter-sm);
+
+    display: flex;
+
+    @include media-up(md) {
+      @include col(6, 12, $gutter-md);
+    }
+
+    @include media-up(lg) {
+      @include col(4, 12, $gutter-md);
+    }
+
+    &--full {
+      flex: 0 0 100%;
+      max-width: 100%;
+    }
+  }
+}
+
+.catalog-shell {
+  @include flex(column, flex-start, stretch, space(6));
+
+  @include media-up(lg) {
+    display: grid;
+    grid-template-columns: rem(300) minmax(0, 1fr);
+    align-items: start;
+    gap: space(6);
+  }
+
+  &__results {
+    min-width: 0;
+  }
+
+  &__detail {
+    min-width: 0;
+  }
+
+  &__bar {
+    @include flex(column, flex-start, flex-start, space(2));
+
+    margin-bottom: space(4);
+
+    @include media-up(md) {
+      @include flex(row, space-between, center, space(4));
+    }
+  }
+
+  &__heading {
+    @include text-style(rem(22), 1.27, 700);
+  }
+
+  &__status {
+    @include text-style(rem(14), 1.43, 400);
+
+    color: $color-text-muted;
+  }
+}

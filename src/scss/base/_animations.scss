@@ -1,0 +1,40 @@
+@use 'sass:map';
+@use '../abstracts' as *;
+
+// Additional Part #8: GPU-friendly animations (ONLY opacity & transform)
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(rem(8));
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes skeleton-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.48;
+  }
+}
+
+.is-appearing {
+  animation: slide-up map.get($duration, slow) $easing both;
+}

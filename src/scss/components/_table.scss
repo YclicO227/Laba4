@@ -1,0 +1,58 @@
+@use '../abstracts' as *;
+
+.meta-list {
+  @include grid-cols(1, space(3));
+
+  padding: space(4);
+  background-color: $color-surface;
+  border: $border-thin solid $color-border;
+  border-radius: $radius-sm;
+
+  @include media-up(md) {
+    @include grid-cols(3, space(4));
+  }
+
+  &__item {
+    @include flex(column, flex-start, flex-start, space(1));
+  }
+
+  &__term {
+    @include text-style(rem(14), 1.43, 400);
+
+    color: $color-text-muted;
+  }
+
+  &__desc {
+    @include text-style(rem(16), 1.5, 600);
+
+    color: $color-text;
+  }
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: $border-thin solid $color-border;
+  border-radius: $radius-sm;
+  overflow: hidden;
+
+  &__caption {
+    @include text-style(rem(14), 1.43, 400);
+
+    text-align: left;
+    color: $color-text-muted;
+    margin-bottom: space(2);
+  }
+
+  th,
+  td {
+    padding: space(3) space(4);
+    border-bottom: $border-thin solid $color-border;
+    text-align: left;
+  }
+
+  thead th {
+    background-color: $color-surface;
+    font-weight: 600;
+  }
+}

@@ -1,0 +1,148 @@
+@use '../abstracts' as *;
+
+.card {
+  @include flex(column, space-between, stretch);
+  @include transition(transform, box-shadow);
+
+  width: 100%;
+  background-color: $color-surface-alt;
+  border: $border-thin solid $color-border;
+  border-radius: $radius-md;
+  box-shadow: $shadow-sm;
+  overflow: hidden;
+
+  &:hover {
+    transform: translateY(rem(-2));
+    box-shadow: $shadow-md;
+  }
+
+  &--skeleton {
+    min-height: rem(340);
+    background-color: $color-skeleton-base;
+    animation: skeleton-pulse 1.2s ease-in-out infinite;
+  }
+
+  &__img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-bottom: $border-thin solid $color-border;
+  }
+
+  &__body {
+    @include flex(column, flex-start, stretch, space(3));
+
+    flex: 1 1 auto;
+    padding: space(5);
+
+    @include media-up(md) {
+      padding: space(6);
+    }
+  }
+
+  &__top {
+    @include flex(row, space-between, center, space(2));
+
+    flex-wrap: wrap;
+  }
+
+  &__company {
+    @include text-style(rem(14), 1.43, 600);
+
+    color: $color-accent;
+  }
+
+  &__title {
+    @include text-style(rem(20), 1.3, 700);
+  }
+
+  &__link {
+    border-radius: $radius-sm;
+
+    &:hover {
+      color: $color-accent;
+    }
+
+    &:focus-visible {
+      @include focus-ring;
+    }
+  }
+
+  &__summary {
+    @include text-style(rem(16), 1.5, 400);
+
+    color: $color-text-muted;
+    flex: 1 1 auto;
+  }
+
+  &__meta {
+    @include text-style(rem(14), 1.43, 400);
+
+    color: $color-text-muted;
+  }
+
+  &__footer {
+    @include flex(row, space-between, center, space(3));
+
+    flex-wrap: wrap;
+    padding-top: space(3);
+    border-top: $border-thin solid $color-border;
+  }
+
+  &__salary {
+    @include text-style(rem(16), 1.5, 700);
+
+    color: $color-success;
+  }
+
+  &__actions {
+    @include flex(row, flex-end, center, space(2));
+  }
+
+  &__like {
+    @include flex(row, center, center, space(1));
+    @include text-style(rem(14), 1.43, 600);
+    @include transition(background-color, border-color, transform);
+
+    min-height: rem(44);
+    padding: space(2) space(3);
+    border: $border-thin solid $color-border;
+    border-radius: $radius-sm;
+    background-color: $color-surface;
+    color: $color-text;
+    cursor: pointer;
+
+    &:hover {
+      background-color: $color-accent-soft;
+      border-color: $color-accent;
+    }
+
+    &:focus-visible {
+      @include focus-ring;
+    }
+
+    &:disabled {
+      opacity: 0.6;
+      cursor: wait;
+    }
+  }
+}
+
+.state {
+  @include flex(column, center, center, space(3));
+
+  width: 100%;
+  padding: space(8);
+  text-align: center;
+  background-color: $color-surface-alt;
+  border: $border-thin solid $color-border;
+  border-radius: $radius-md;
+  color: $color-text-muted;
+
+  &--error {
+    background-color: $color-error-soft;
+    border-color: $color-error;
+    color: $color-error;
+  }
+}

@@ -1,0 +1,61 @@
+<header class="header">
+  <div class="header__inner">
+    <a class="header__logo" href="index.html">
+      <span class="header__mark" aria-hidden="true">D</span>
+      <span class="header__brand">DevHire</span>
+    </a>
+
+    <nav class="nav" id="primary-nav" aria-label="Main" data-nav>
+      <ul class="nav__list">
+        <li class="nav__item">
+          <a
+            class="nav__link"
+            href="index.html"
+            data-i18n="nav.home"
+            <%- active === 'home' ? 'aria-current="page"' : '' %>
+          >Home</a>
+        </li>
+        <li class="nav__item">
+          <a
+            class="nav__link"
+            href="list.html"
+            data-i18n="nav.jobs"
+            <%- active === 'jobs' ? 'aria-current="page"' : '' %>
+          >Jobs</a>
+        </li>
+        <li class="nav__item">
+          <a
+            class="nav__link"
+            href="details.html?id=1"
+            data-i18n="nav.details"
+            <%- active === 'details' ? 'aria-current="page"' : '' %>
+          >Job Details</a>
+        </li>
+        <li class="nav__item">
+          <a
+            class="nav__link"
+            href="form.html"
+            data-i18n="nav.apply"
+            <%- active === 'apply' ? 'aria-current="page"' : '' %>
+          >Apply</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <a class="button button--primary header__cta" href="form.html" data-i18n="nav.postJob">Apply Now</a>
+      <button
+        class="header__burger"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        data-burger
+      >
+        <span class="header__burger-bar" aria-hidden="true"></span>
+        <span class="header__burger-bar" aria-hidden="true"></span>
+        <span class="header__burger-bar" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>

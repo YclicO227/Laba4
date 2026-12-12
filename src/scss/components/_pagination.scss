@@ -1,0 +1,43 @@
+@use '../abstracts' as *;
+
+.pagination {
+  @include flex(row, center, center, space(2));
+
+  flex-wrap: wrap;
+  margin-top: space(8);
+
+  &__btn {
+    @include flex(row, center, center);
+    @include text-style(rem(16), 1.5, 600);
+    @include transition(background-color, color, border-color);
+
+    min-width: rem(44);
+    min-height: rem(44);
+    padding: space(2) space(4);
+    border: $border-thin solid $color-border;
+    border-radius: $radius-sm;
+    background-color: $color-surface-alt;
+    color: $color-text;
+    cursor: pointer;
+
+    &:hover {
+      background-color: $color-accent-soft;
+      border-color: $color-accent;
+    }
+
+    &:focus-visible {
+      @include focus-ring;
+    }
+
+    &[aria-current='page'] {
+      background-color: $color-accent;
+      border-color: $color-accent;
+      color: $color-on-accent;
+    }
+
+    &:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+  }
+}

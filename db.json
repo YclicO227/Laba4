@@ -1,0 +1,1182 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Frontend Engineer (SCSS & Modular JS)",
+      "companyId": 1,
+      "companyName": "LinearFlow",
+      "category": "frontend",
+      "level": "middle",
+      "workMode": "remote",
+      "location": "Remote · Europe",
+      "salaryMin": 4200,
+      "salaryMax": 5800,
+      "likes": 14,
+      "publishedAt": "2026-11-01",
+      "cover": "img/cover-frontend",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 3,
+      "summary": "Join LinearFlow to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with JavaScript, SCSS, BEM, Vite in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "JavaScript",
+        "SCSS",
+        "BEM",
+        "Vite"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Junior Full-Stack Web Developer",
+      "companyId": 2,
+      "companyName": "PulseCloud",
+      "category": "backend",
+      "level": "junior",
+      "workMode": "hybrid",
+      "location": "Hybrid · Kyiv",
+      "salaryMin": 1950,
+      "salaryMax": 2800,
+      "likes": 21,
+      "publishedAt": "2026-11-02",
+      "cover": "img/cover-backend",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 1,
+      "summary": "Join PulseCloud to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Node.js, ES6, REST API, HTML5 in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Node.js",
+        "ES6",
+        "REST API",
+        "HTML5"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Product UI/UX Accessibility Engineer",
+      "companyId": 3,
+      "companyName": "NovaMetrics",
+      "category": "product",
+      "level": "middle",
+      "workMode": "remote",
+      "location": "Remote · Europe",
+      "salaryMin": 4100,
+      "salaryMax": 5500,
+      "likes": 28,
+      "publishedAt": "2026-11-03",
+      "cover": "img/cover-product",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 3,
+      "summary": "Join NovaMetrics to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Figma, HTML5, WCAG, ARIA in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Figma",
+        "HTML5",
+        "WCAG",
+        "ARIA"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Senior Backend Node.js Architect",
+      "companyId": 4,
+      "companyName": "ShieldOps AI",
+      "category": "backend",
+      "level": "senior",
+      "workMode": "remote",
+      "location": "Remote · Europe",
+      "salaryMin": 6050,
+      "salaryMax": 8000,
+      "likes": 35,
+      "publishedAt": "2026-11-04",
+      "cover": "img/cover-backend",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 5,
+      "summary": "Join ShieldOps AI to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Node.js, PostgreSQL, Docker, Redis in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Node.js",
+        "PostgreSQL",
+        "Docker",
+        "Redis"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "QA Automation Engineer (Playwright)",
+      "companyId": 5,
+      "companyName": "CraftPay",
+      "category": "qa",
+      "level": "middle",
+      "workMode": "remote",
+      "location": "Remote · Europe",
+      "salaryMin": 2900,
+      "salaryMax": 4100,
+      "likes": 42,
+      "publishedAt": "2026-11-05",
+      "cover": "img/cover-qa",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 3,
+      "summary": "Join CraftPay to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Playwright, JavaScript, CI/CD, ESLint in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Playwright",
+        "JavaScript",
+        "CI/CD",
+        "ESLint"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Frontend Performance Specialist",
+      "companyId": 6,
+      "companyName": "VortexLabs",
+      "category": "frontend",
+      "level": "senior",
+      "workMode": "hybrid",
+      "location": "Hybrid · Lviv",
+      "salaryMin": 5050,
+      "salaryMax": 6700,
+      "likes": 49,
+      "publishedAt": "2026-11-06",
+      "cover": "img/cover-frontend",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 5,
+      "summary": "Join VortexLabs to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Vite, WebP, Core Web Vitals, SCSS in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Vite",
+        "WebP",
+        "Core Web Vitals",
+        "SCSS"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Junior Frontend Developer (HTML/SCSS)",
+      "companyId": 7,
+      "companyName": "FluxData",
+      "category": "frontend",
+      "level": "junior",
+      "workMode": "onsite",
+      "location": "On-site · Berlin",
+      "salaryMin": 1700,
+      "salaryMax": 2500,
+      "likes": 56,
+      "publishedAt": "2026-11-07",
+      "cover": "img/cover-frontend",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 1,
+      "summary": "Join FluxData to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with HTML5, SCSS 7-1, BEM, Git in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "HTML5",
+        "SCSS 7-1",
+        "BEM",
+        "Git"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Cloud DevOps & Platform Engineer",
+      "companyId": 8,
+      "companyName": "OrbitScale",
+      "category": "devops",
+      "level": "senior",
+      "workMode": "remote",
+      "location": "Remote · Europe",
+      "salaryMin": 5850,
+      "salaryMax": 7800,
+      "likes": 63,
+      "publishedAt": "2026-11-08",
+      "cover": "img/cover-devops",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 5,
+      "summary": "Join OrbitScale to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Kubernetes, Terraform, Linux, GitHub Actions in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Kubernetes",
+        "Terraform",
+        "Linux",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Data Visualization Frontend Engineer",
+      "companyId": 1,
+      "companyName": "LinearFlow",
+      "category": "data",
+      "level": "middle",
+      "workMode": "remote",
+      "location": "Remote · Europe",
+      "salaryMin": 4000,
+      "salaryMax": 5400,
+      "likes": 70,
+      "publishedAt": "2026-11-09",
+      "cover": "img/cover-data",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 3,
+      "summary": "Join LinearFlow to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Canvas, SVG, ES6 Modules, Axios in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Canvas",
+        "SVG",
+        "ES6 Modules",
+        "Axios"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Junior QA Manual & API Tester",
+      "companyId": 2,
+      "companyName": "PulseCloud",
+      "category": "qa",
+      "level": "junior",
+      "workMode": "onsite",
+      "location": "On-site · Kyiv",
+      "salaryMin": 1350,
+      "salaryMax": 2000,
+      "likes": 77,
+      "publishedAt": "2026-11-10",
+      "cover": "img/cover-qa",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 1,
+      "summary": "Join PulseCloud to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with REST, JSON, Postman, DevTools in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "REST",
+        "JSON",
+        "Postman",
+        "DevTools"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Design Systems Engineer",
+      "companyId": 3,
+      "companyName": "NovaMetrics",
+      "category": "product",
+      "level": "senior",
+      "workMode": "remote",
+      "location": "Remote · Europe",
+      "salaryMin": 5500,
+      "salaryMax": 7200,
+      "likes": 19,
+      "publishedAt": "2026-11-11",
+      "cover": "img/cover-product",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 5,
+      "summary": "Join NovaMetrics to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Figma Tokens, SCSS, Stylelint, A11y in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Figma Tokens",
+        "SCSS",
+        "Stylelint",
+        "A11y"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Middle Backend API Engineer",
+      "companyId": 4,
+      "companyName": "ShieldOps AI",
+      "category": "backend",
+      "level": "middle",
+      "workMode": "hybrid",
+      "location": "Hybrid · Warsaw",
+      "salaryMin": 3950,
+      "salaryMax": 5400,
+      "likes": 26,
+      "publishedAt": "2026-11-12",
+      "cover": "img/cover-backend",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 3,
+      "summary": "Join ShieldOps AI to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Express, REST, OpenAPI, SQL in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Express",
+        "REST",
+        "OpenAPI",
+        "SQL"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Site Reliability Engineer (SRE)",
+      "companyId": 5,
+      "companyName": "CraftPay",
+      "category": "devops",
+      "level": "middle",
+      "workMode": "remote",
+      "location": "Remote · Europe",
+      "salaryMin": 4400,
+      "salaryMax": 5900,
+      "likes": 33,
+      "publishedAt": "2026-11-13",
+      "cover": "img/cover-devops",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 3,
+      "summary": "Join CraftPay to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Prometheus, Grafana, Docker, Bash in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Prometheus",
+        "Grafana",
+        "Docker",
+        "Bash"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Analytics Pipeline Engineer",
+      "companyId": 6,
+      "companyName": "VortexLabs",
+      "category": "data",
+      "level": "senior",
+      "workMode": "remote",
+      "location": "Remote · Europe",
+      "salaryMin": 5450,
+      "salaryMax": 7100,
+      "likes": 40,
+      "publishedAt": "2026-11-14",
+      "cover": "img/cover-data",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 5,
+      "summary": "Join VortexLabs to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Python, SQL, ETL, Streaming in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Python",
+        "SQL",
+        "ETL",
+        "Streaming"
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Junior Product UI Developer",
+      "companyId": 7,
+      "companyName": "FluxData",
+      "category": "product",
+      "level": "junior",
+      "workMode": "remote",
+      "location": "Remote · Europe",
+      "salaryMin": 1900,
+      "salaryMax": 2700,
+      "likes": 47,
+      "publishedAt": "2026-11-15",
+      "cover": "img/cover-product",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 1,
+      "summary": "Join FluxData to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Figma, Semantic HTML, CSS Grid, BEM in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Figma",
+        "Semantic HTML",
+        "CSS Grid",
+        "BEM"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "Security & API Gateway Engineer",
+      "companyId": 8,
+      "companyName": "OrbitScale",
+      "category": "backend",
+      "level": "senior",
+      "workMode": "onsite",
+      "location": "On-site · Tallinn",
+      "salaryMin": 6250,
+      "salaryMax": 8200,
+      "likes": 54,
+      "publishedAt": "2026-11-16",
+      "cover": "img/cover-backend",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 5,
+      "summary": "Join OrbitScale to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with OAuth2, TLS, Node.js, Zero Trust in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "OAuth2",
+        "TLS",
+        "Node.js",
+        "Zero Trust"
+      ]
+    },
+    {
+      "id": 17,
+      "title": "Frontend Engineer (SCSS & Modular JS) — Core Platform",
+      "companyId": 1,
+      "companyName": "LinearFlow",
+      "category": "frontend",
+      "level": "middle",
+      "workMode": "hybrid",
+      "location": "Hybrid · Kyiv",
+      "salaryMin": 4200,
+      "salaryMax": 5800,
+      "likes": 61,
+      "publishedAt": "2026-11-17",
+      "cover": "img/cover-frontend",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 3,
+      "summary": "Join LinearFlow to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with JavaScript, SCSS, BEM, Vite in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "JavaScript",
+        "SCSS",
+        "BEM",
+        "Vite"
+      ]
+    },
+    {
+      "id": 18,
+      "title": "Junior Full-Stack Web Developer — Growth Squad",
+      "companyId": 2,
+      "companyName": "PulseCloud",
+      "category": "backend",
+      "level": "junior",
+      "workMode": "onsite",
+      "location": "On-site · Kyiv",
+      "salaryMin": 1950,
+      "salaryMax": 2800,
+      "likes": 68,
+      "publishedAt": "2026-11-18",
+      "cover": "img/cover-backend",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 1,
+      "summary": "Join PulseCloud to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Node.js, ES6, REST API, HTML5 in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Node.js",
+        "ES6",
+        "REST API",
+        "HTML5"
+      ]
+    },
+    {
+      "id": 19,
+      "title": "Product UI/UX Accessibility Engineer — Core Platform",
+      "companyId": 3,
+      "companyName": "NovaMetrics",
+      "category": "product",
+      "level": "middle",
+      "workMode": "remote",
+      "location": "Remote · Europe",
+      "salaryMin": 4100,
+      "salaryMax": 5500,
+      "likes": 75,
+      "publishedAt": "2026-10-19",
+      "cover": "img/cover-product",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 3,
+      "summary": "Join NovaMetrics to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Figma, HTML5, WCAG, ARIA in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Figma",
+        "HTML5",
+        "WCAG",
+        "ARIA"
+      ]
+    },
+    {
+      "id": 20,
+      "title": "Senior Backend Node.js Architect — Growth Squad",
+      "companyId": 4,
+      "companyName": "ShieldOps AI",
+      "category": "backend",
+      "level": "senior",
+      "workMode": "hybrid",
+      "location": "Hybrid · Warsaw",
+      "salaryMin": 6050,
+      "salaryMax": 8000,
+      "likes": 17,
+      "publishedAt": "2026-10-20",
+      "cover": "img/cover-backend",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 5,
+      "summary": "Join ShieldOps AI to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Node.js, PostgreSQL, Docker, Redis in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Node.js",
+        "PostgreSQL",
+        "Docker",
+        "Redis"
+      ]
+    },
+    {
+      "id": 21,
+      "title": "QA Automation Engineer (Playwright) — Core Platform",
+      "companyId": 5,
+      "companyName": "CraftPay",
+      "category": "qa",
+      "level": "middle",
+      "workMode": "onsite",
+      "location": "On-site · Dnipro",
+      "salaryMin": 2900,
+      "salaryMax": 4100,
+      "likes": 24,
+      "publishedAt": "2026-10-21",
+      "cover": "img/cover-qa",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 3,
+      "summary": "Join CraftPay to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Playwright, JavaScript, CI/CD, ESLint in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Playwright",
+        "JavaScript",
+        "CI/CD",
+        "ESLint"
+      ]
+    },
+    {
+      "id": 22,
+      "title": "Frontend Performance Specialist — Growth Squad",
+      "companyId": 6,
+      "companyName": "VortexLabs",
+      "category": "frontend",
+      "level": "senior",
+      "workMode": "remote",
+      "location": "Remote · Europe",
+      "salaryMin": 5050,
+      "salaryMax": 6700,
+      "likes": 31,
+      "publishedAt": "2026-10-22",
+      "cover": "img/cover-frontend",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 5,
+      "summary": "Join VortexLabs to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Vite, WebP, Core Web Vitals, SCSS in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Vite",
+        "WebP",
+        "Core Web Vitals",
+        "SCSS"
+      ]
+    },
+    {
+      "id": 23,
+      "title": "Junior Frontend Developer (HTML/SCSS) — Core Platform",
+      "companyId": 7,
+      "companyName": "FluxData",
+      "category": "frontend",
+      "level": "junior",
+      "workMode": "hybrid",
+      "location": "Hybrid · Berlin",
+      "salaryMin": 1700,
+      "salaryMax": 2500,
+      "likes": 38,
+      "publishedAt": "2026-10-23",
+      "cover": "img/cover-frontend",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 1,
+      "summary": "Join FluxData to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with HTML5, SCSS 7-1, BEM, Git in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "HTML5",
+        "SCSS 7-1",
+        "BEM",
+        "Git"
+      ]
+    },
+    {
+      "id": 24,
+      "title": "Cloud DevOps & Platform Engineer — Growth Squad",
+      "companyId": 8,
+      "companyName": "OrbitScale",
+      "category": "devops",
+      "level": "senior",
+      "workMode": "onsite",
+      "location": "On-site · Tallinn",
+      "salaryMin": 5850,
+      "salaryMax": 7800,
+      "likes": 45,
+      "publishedAt": "2026-10-24",
+      "cover": "img/cover-devops",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 5,
+      "summary": "Join OrbitScale to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Kubernetes, Terraform, Linux, GitHub Actions in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Kubernetes",
+        "Terraform",
+        "Linux",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "id": 25,
+      "title": "Data Visualization Frontend Engineer — Core Platform",
+      "companyId": 1,
+      "companyName": "LinearFlow",
+      "category": "data",
+      "level": "middle",
+      "workMode": "remote",
+      "location": "Remote · Europe",
+      "salaryMin": 4000,
+      "salaryMax": 5400,
+      "likes": 52,
+      "publishedAt": "2026-10-25",
+      "cover": "img/cover-data",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 3,
+      "summary": "Join LinearFlow to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Canvas, SVG, ES6 Modules, Axios in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Canvas",
+        "SVG",
+        "ES6 Modules",
+        "Axios"
+      ]
+    },
+    {
+      "id": 26,
+      "title": "Junior QA Manual & API Tester — Growth Squad",
+      "companyId": 2,
+      "companyName": "PulseCloud",
+      "category": "qa",
+      "level": "junior",
+      "workMode": "hybrid",
+      "location": "Hybrid · Kyiv",
+      "salaryMin": 1350,
+      "salaryMax": 2000,
+      "likes": 59,
+      "publishedAt": "2026-10-26",
+      "cover": "img/cover-qa",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 1,
+      "summary": "Join PulseCloud to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with REST, JSON, Postman, DevTools in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "REST",
+        "JSON",
+        "Postman",
+        "DevTools"
+      ]
+    },
+    {
+      "id": 27,
+      "title": "Design Systems Engineer — Core Platform",
+      "companyId": 3,
+      "companyName": "NovaMetrics",
+      "category": "product",
+      "level": "senior",
+      "workMode": "onsite",
+      "location": "On-site · Lviv",
+      "salaryMin": 5500,
+      "salaryMax": 7200,
+      "likes": 66,
+      "publishedAt": "2026-10-27",
+      "cover": "img/cover-product",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 5,
+      "summary": "Join NovaMetrics to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Figma Tokens, SCSS, Stylelint, A11y in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Figma Tokens",
+        "SCSS",
+        "Stylelint",
+        "A11y"
+      ]
+    },
+    {
+      "id": 28,
+      "title": "Middle Backend API Engineer — Growth Squad",
+      "companyId": 4,
+      "companyName": "ShieldOps AI",
+      "category": "backend",
+      "level": "middle",
+      "workMode": "remote",
+      "location": "Remote · Europe",
+      "salaryMin": 3950,
+      "salaryMax": 5400,
+      "likes": 73,
+      "publishedAt": "2026-10-01",
+      "cover": "img/cover-backend",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 3,
+      "summary": "Join ShieldOps AI to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Express, REST, OpenAPI, SQL in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Express",
+        "REST",
+        "OpenAPI",
+        "SQL"
+      ]
+    },
+    {
+      "id": 29,
+      "title": "Site Reliability Engineer (SRE) — Core Platform",
+      "companyId": 5,
+      "companyName": "CraftPay",
+      "category": "devops",
+      "level": "middle",
+      "workMode": "hybrid",
+      "location": "Hybrid · Dnipro",
+      "salaryMin": 4400,
+      "salaryMax": 5900,
+      "likes": 15,
+      "publishedAt": "2026-10-02",
+      "cover": "img/cover-devops",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 3,
+      "summary": "Join CraftPay to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Prometheus, Grafana, Docker, Bash in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Prometheus",
+        "Grafana",
+        "Docker",
+        "Bash"
+      ]
+    },
+    {
+      "id": 30,
+      "title": "Analytics Pipeline Engineer — Growth Squad",
+      "companyId": 6,
+      "companyName": "VortexLabs",
+      "category": "data",
+      "level": "senior",
+      "workMode": "onsite",
+      "location": "On-site · Lviv",
+      "salaryMin": 5450,
+      "salaryMax": 7100,
+      "likes": 22,
+      "publishedAt": "2026-10-03",
+      "cover": "img/cover-data",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 5,
+      "summary": "Join VortexLabs to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Python, SQL, ETL, Streaming in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Python",
+        "SQL",
+        "ETL",
+        "Streaming"
+      ]
+    },
+    {
+      "id": 31,
+      "title": "Junior Product UI Developer — Core Platform",
+      "companyId": 7,
+      "companyName": "FluxData",
+      "category": "product",
+      "level": "junior",
+      "workMode": "remote",
+      "location": "Remote · Europe",
+      "salaryMin": 1900,
+      "salaryMax": 2700,
+      "likes": 29,
+      "publishedAt": "2026-10-04",
+      "cover": "img/cover-product",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 1,
+      "summary": "Join FluxData to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with Figma, Semantic HTML, CSS Grid, BEM in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "Figma",
+        "Semantic HTML",
+        "CSS Grid",
+        "BEM"
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Security & API Gateway Engineer — Growth Squad",
+      "companyId": 8,
+      "companyName": "OrbitScale",
+      "category": "backend",
+      "level": "senior",
+      "workMode": "hybrid",
+      "location": "Hybrid · Tallinn",
+      "salaryMin": 6250,
+      "salaryMax": 8200,
+      "likes": 36,
+      "publishedAt": "2026-10-05",
+      "cover": "img/cover-backend",
+      "employmentType": "Full-time · B2B / Employment",
+      "experienceYears": 5,
+      "summary": "Join OrbitScale to build clean, accessible, high-performance web products with modern standards and direct founder collaboration.",
+      "responsibilities": [
+        "Translate Figma tokens and component variants into clean BEM SCSS 7-1 modules.",
+        "Implement responsive Mobile-First interfaces across 360px, 768px, and 1280px+ viewports.",
+        "Integrate REST APIs via Axios with URL state synchronization, caching, and ARIA accessibility."
+      ],
+      "requirements": [
+        "Strong command of semantic HTML5, WCAG 2.1 AA contrast, and keyboard navigation.",
+        "Hands-on experience with OAuth2, TLS, Node.js, Zero Trust in collaborative Git workflows.",
+        "Clean code discipline verified with ESLint and Stylelint."
+      ],
+      "tags": [
+        "OAuth2",
+        "TLS",
+        "Node.js",
+        "Zero Trust"
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "id": 1,
+      "name": "LinearFlow",
+      "city": "Kyiv / Remote",
+      "size": "45 engineers",
+      "website": "https://linearflow.example.com",
+      "Stage": "Series A"
+    },
+    {
+      "id": 2,
+      "name": "PulseCloud",
+      "city": "Kyiv",
+      "size": "80 engineers",
+      "website": "https://pulsecloud.example.com",
+      "Stage": "Series B"
+    },
+    {
+      "id": 3,
+      "name": "NovaMetrics",
+      "city": "Lviv / Remote",
+      "size": "32 engineers",
+      "website": "https://novametrics.example.com",
+      "Stage": "Seed"
+    },
+    {
+      "id": 4,
+      "name": "ShieldOps AI",
+      "city": "Warsaw / EU",
+      "size": "60 engineers",
+      "website": "https://shieldops.example.com",
+      "Stage": "Series A"
+    },
+    {
+      "id": 5,
+      "name": "CraftPay",
+      "city": "Dnipro / Remote",
+      "size": "110 engineers",
+      "website": "https://craftpay.example.com",
+      "Stage": "Series B"
+    },
+    {
+      "id": 6,
+      "name": "VortexLabs",
+      "city": "Lviv",
+      "size": "28 engineers",
+      "website": "https://vortexlabs.example.com",
+      "Stage": "Seed"
+    },
+    {
+      "id": 7,
+      "name": "FluxData",
+      "city": "Berlin / Remote",
+      "size": "54 engineers",
+      "website": "https://fluxdata.example.com",
+      "Stage": "Series A"
+    },
+    {
+      "id": 8,
+      "name": "OrbitScale",
+      "city": "Tallinn / Remote",
+      "size": "39 engineers",
+      "website": "https://orbitscale.example.com",
+      "Stage": "Seed"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "jobId": 1,
+      "author": "Ihor Bondar, Frontend Lead",
+      "rating": 5,
+      "text": "Zero legacy frameworks, fast Vite builds, and transparent engineering culture."
+    },
+    {
+      "id": 2,
+      "jobId": 1,
+      "author": "Olena Savchenko, Product Designer",
+      "rating": 5,
+      "text": "Our Figma tokens map 1-to-1 to SCSS variables, making design handoff effortless."
+    },
+    {
+      "id": 3,
+      "jobId": 2,
+      "author": "Maksym Koval, Mentor",
+      "rating": 5,
+      "text": "Structured onboarding with weekly code reviews and real production ownership."
+    }
+  ],
+  "applications": []
+}

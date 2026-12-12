@@ -1,0 +1,26 @@
+@use 'sass:math';
+@use 'sass:color';
+@use 'sass:map';
+@use 'variables' as v;
+
+@function rem($px) {
+  @return math.div($px, 16) * 1rem;
+}
+
+@function tint($clr, $amount) {
+  @return color.mix(#fff, $clr, $amount);
+}
+
+@function shade($clr, $amount) {
+  @return color.mix(#000, $clr, $amount);
+}
+
+@function space($key) {
+  $val: map.get(v.$space, $key);
+
+  @if not $val {
+    @error "Unknown spacing token: #{$key}";
+  }
+
+  @return $val;
+}

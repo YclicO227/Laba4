@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse Startup Jobs | DevHire</title>
+  <meta name="description" content="Search, filter, and sort verified IT startup engineering roles by stack, seniority, work mode, and salary.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <%- include('partials/header', { active: 'jobs' }) %>
+
+  <main class="page-main" id="main">
+    <div class="page-container">
+      <header class="page-header">
+        <h1 class="page-header__title" data-i18n="jobs.title">Browse Startup Engineering Jobs</h1>
+        <p class="page-header__subtitle" data-i18n="jobs.subtitle">
+          Filter open roles by keyword, work mode, seniority, and salary. State is synchronized with the URL.
+        </p>
+      </header>
+
+      <div class="catalog-shell" data-catalog-shell>
+        <aside class="catalog-shell__filters" aria-label="Job filters">
+          <form class="filters" action="list.html" method="get" data-filter-form>
+            <div class="input">
+              <label class="input__label" for="q" data-i18n="jobs.searchLabel">Keyword search</label>
+              <input
+                class="input__field"
+                id="q"
+                name="q"
+                type="search"
+                placeholder="Role, company, or stack..."
+                data-i18n-placeholder="jobs.searchPlaceholder"
+              >
+            </div>
+
+            <div class="input">
+              <label class="input__label" for="workMode" data-i18n="jobs.modeLabel">Work mode</label>
+              <select class="input__field" id="workMode" name="workMode">
+                <option value="">All modes</option>
+                <option value="remote">Remote</option>
+                <option value="hybrid">Hybrid</option>
+                <option value="onsite">On-site</option>
+              </select>
+            </div>
+
+            <div class="input">
+              <label class="input__label" for="level" data-i18n="jobs.levelLabel">Seniority</label>
+              <select class="input__field" id="level" name="level">
+                <option value="">All levels</option>
+                <option value="junior">Junior</option>
+                <option value="middle">Middle</option>
+                <option value="senior">Senior</option>
+              </select>
+            </div>
+
+            <div class="input">
+              <label class="input__label" for="sort" data-i18n="jobs.sortLabel">Sort by</label>
+              <select class="input__field" id="sort" name="sort">
+                <option value="publishedAt:desc">Newest first</option>
+                <option value="salaryMax:desc">Highest salary</option>
+                <option value="salaryMax:asc">Lowest salary</option>
+                <option value="likes:desc">Most bookmarked</option>
+              </select>
+            </div>
+
+            <div class="filters__actions">
+              <button class="button button--primary" type="submit" data-i18n="jobs.applyFilters">Apply</button>
+              <button class="button button--ghost" type="reset" data-action="reset-filters" data-i18n="jobs.resetFilters">Reset</button>
+            </div>
+          </form>
+        </aside>
+
+        <section class="catalog-shell__results" aria-labelledby="results-title" data-list-section>
+          <div class="catalog-shell__bar">
+            <h2 class="catalog-shell__heading" id="results-title">Open Roles</h2>
+            <p class="catalog-shell__status" role="status" aria-live="polite" data-list-status>Showing verified startup roles</p>
+          </div>
+
+          <ul class="catalog" data-list-root>
+            <%- include('partials/card', {
+              job: {
+                id: 1,
+                companyName: 'LinearFlow',
+                badge: 'Remote · EU',
+                title: 'Frontend Engineer (SCSS & Modular JS)',
+                summary: 'Build accessible design systems, responsive BEM layouts, and fast modular web interfaces.',
+                tags: 'JavaScript · SCSS · Vite',
+                publishedAt: '2026-11-01',
+                dateLabel: 'Nov 1, 2026',
+                salary: '$4,200 – $5,800 / mo',
+                likes: 14,
+                cover: 'img/cover-frontend',
+                href: '#/item/1'
+              }
+            }) %>
+            <%- include('partials/card', {
+              job: {
+                id: 2,
+                companyName: 'PulseCloud',
+                badge: 'Hybrid · Kyiv',
+                title: 'Junior Full-Stack Web Developer',
+                summary: 'Ship product features across REST APIs, modular ES6 frontends, and cloud dashboards.',
+                tags: 'Node.js · ES6 · REST API',
+                publishedAt: '2026-11-02',
+                dateLabel: 'Nov 2, 2026',
+                salary: '$1,950 – $2,800 / mo',
+                likes: 21,
+                cover: 'img/cover-backend',
+                href: '#/item/2'
+              }
+            }) %>
+          </ul>
+
+          <nav class="pagination" aria-label="Jobs pagination" data-paginator></nav>
+        </section>
+
+        <section class="catalog-shell__detail is-hidden" aria-label="Selected role details" data-inline-detail></section>
+      </div>
+    </div>
+  </main>
+
+  <%- include('partials/footer') %>
+</body>
+</html>

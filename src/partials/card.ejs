@@ -1,0 +1,54 @@
+<li class="catalog__item">
+  <article class="card is-appearing" data-id="<%= job.id %>">
+    <picture>
+      <source
+        type="image/webp"
+        srcset="<%= job.cover %>-640.webp 640w, <%= job.cover %>-1280.webp 1280w, <%= job.cover %>-1920.webp 1920w"
+        sizes="(min-width: 1280px) 380px, (min-width: 768px) 45vw, 100vw"
+      >
+      <img
+        class="card__img"
+        src="<%= job.cover %>-640.jpg"
+        srcset="<%= job.cover %>-640.jpg 640w, <%= job.cover %>-1280.jpg 1280w, <%= job.cover %>-1920.jpg 1920w"
+        sizes="(min-width: 1280px) 380px, (min-width: 768px) 45vw, 100vw"
+        width="640"
+        height="360"
+        alt=""
+        loading="lazy"
+      >
+    </picture>
+
+    <div class="card__body">
+      <div class="card__top">
+        <span class="card__company"><%= job.companyName %></span>
+        <span class="badge"><%= job.badge %></span>
+      </div>
+
+      <h3 class="card__title">
+        <a class="card__link" href="<%= job.href %>"><%= job.title %></a>
+      </h3>
+
+      <p class="card__summary"><%= job.summary %></p>
+
+      <p class="card__meta">
+        <span><%= job.tags %></span>
+        &middot;
+        <time datetime="<%= job.publishedAt %>"><%= job.dateLabel %></time>
+      </p>
+
+      <div class="card__footer">
+        <span class="card__salary"><%= job.salary %></span>
+        <div class="card__actions">
+          <button
+            class="card__like"
+            type="button"
+            data-action="like"
+            data-likes="<%= job.likes %>"
+            aria-label="Bookmark <%= job.title %>"
+          >&#9829; <%= job.likes %></button>
+          <a class="button button--secondary" href="<%= job.href %>">View Role</a>
+        </div>
+      </div>
+    </div>
+  </article>
+</li>

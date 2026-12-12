@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevHire — Startup Engineering Job Board</title>
+  <meta name="description" content="Find verified software engineering roles at transparent product startups with published salary ranges.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <script type="module" src="./main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <%- include('partials/header', { active: 'home' }) %>
+
+  <main class="page-main" id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <div class="hero__content">
+          <p class="badge" data-i18n="home.badge">540+ Verified Startup Roles &middot; Direct Founders</p>
+          <h1 class="hero__title" id="hero-title" data-i18n="home.title">
+            Find Engineering Roles at Transparent Product Startups
+          </h1>
+          <p class="hero__lead" data-i18n="home.lead">
+            Every listing includes verified salary ranges, modern tech stack tags, and direct engineering team applications — zero recruiter spam.
+          </p>
+
+          <form class="hero__search" action="list.html" method="get">
+            <div class="input hero__search-input">
+              <label class="input__label" for="hero-q">Search role or tech stack</label>
+              <input
+                class="input__field"
+                id="hero-q"
+                name="q"
+                type="search"
+                placeholder="e.g. Frontend, SCSS, Node.js..."
+                data-i18n-placeholder="jobs.searchPlaceholder"
+              >
+            </div>
+            <button class="button button--primary" type="submit" data-i18n="home.exploreBtn">Explore Open Jobs</button>
+          </form>
+        </div>
+
+        <div class="hero__media">
+          <picture>
+            <source media="(min-width: 768px)" type="image/webp" srcset="img/hero-wide.webp">
+            <source media="(min-width: 768px)" srcset="img/hero-wide.jpg">
+            <source type="image/webp" srcset="img/hero-narrow.webp">
+            <img
+              class="hero__img"
+              src="img/hero-narrow.jpg"
+              width="720"
+              height="540"
+              alt="Overview of DevHire verified engineering roles and salary transparency metrics"
+              loading="eager"
+            >
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics" aria-labelledby="metrics-title">
+      <div class="metrics__inner">
+        <h2 class="visually-hidden" id="metrics-title">Weekly Platform Metrics</h2>
+        <ul class="metrics__list">
+          <li class="metrics__card">
+            <span class="metrics__value">32+ Roles</span>
+            <span class="metrics__label">Verified Remote &amp; Hybrid IT openings</span>
+          </li>
+          <li class="metrics__card">
+            <span class="metrics__value">$4,400 / mo</span>
+            <span class="metrics__label">Median published software salary</span>
+          </li>
+          <li class="metrics__card">
+            <span class="metrics__value">48 Hours</span>
+            <span class="metrics__label">Average engineering lead response time</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="featured" aria-labelledby="featured-title">
+      <div class="featured__inner">
+        <div class="featured__head">
+          <h2 class="featured__title" id="featured-title" data-i18n="home.featuredTitle">Featured Engineering Openings</h2>
+          <a class="button button--secondary" href="list.html" data-i18n="home.viewAllBtn">View All 32 Roles</a>
+        </div>
+
+        <ul class="catalog" data-home-featured>
+          <%- include('partials/card', {
+            job: {
+              id: 1,
+              companyName: 'LinearFlow',
+              badge: 'Remote · EU',
+              title: 'Frontend Engineer (SCSS & Modular JS)',
+              summary: 'Build accessible design systems, responsive BEM layouts, and fast modular web interfaces.',
+              tags: 'JavaScript · SCSS · Vite',
+              publishedAt: '2026-11-01',
+              dateLabel: 'Nov 1, 2026',
+              salary: '$4,200 – $5,800 / mo',
+              likes: 14,
+              cover: 'img/cover-frontend',
+              href: 'details.html?id=1'
+            }
+          }) %>
+          <%- include('partials/card', {
+            job: {
+              id: 2,
+              companyName: 'PulseCloud',
+              badge: 'Hybrid · Kyiv',
+              title: 'Junior Full-Stack Web Developer',
+              summary: 'Ship product features across REST APIs, modular ES6 frontends, and cloud dashboards.',
+              tags: 'Node.js · ES6 · REST API',
+              publishedAt: '2026-11-02',
+              dateLabel: 'Nov 2, 2026',
+              salary: '$1,950 – $2,800 / mo',
+              likes: 21,
+              cover: 'img/cover-backend',
+              href: 'details.html?id=2'
+            }
+          }) %>
+          <%- include('partials/card', {
+            job: {
+              id: 3,
+              companyName: 'NovaMetrics',
+              badge: 'Remote · Europe',
+              title: 'Product UI/UX Accessibility Engineer',
+              summary: 'Bridge Figma component libraries with semantic HTML5 and WCAG 2.1 AA accessible code.',
+              tags: 'Figma · HTML5 · WCAG',
+              publishedAt: '2026-11-03',
+              dateLabel: 'Nov 3, 2026',
+              salary: '$4,100 – $5,500 / mo',
+              likes: 28,
+              cover: 'img/cover-product',
+              href: 'details.html?id=3'
+            }
+          }) %>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <%- include('partials/footer') %>
+</body>
+</html>

@@ -1,0 +1,72 @@
+@use 'sass:math';
+@use 'sass:map';
+@use 'variables' as v;
+@use 'functions' as fn;
+
+@mixin media-up($bp) {
+  $val: map.get(v.$breakpoints, $bp);
+
+  @if not $val {
+    @error "Unknown breakpoint: #{$bp}";
+  }
+
+  @media (min-width: $val) {
+    @content;
+  }
+}
+
+@mixin container($max: v.$container-max) {
+  width: 100%;
+  max-width: $max;
+  margin-inline: auto;
+  padding-inline: v.$gutter-sm;
+
+  @include media-up(md) {
+    padding-inline: v.$gutter-md;
+  }
+}
+
+@mixin flex($dir: row, $justify: flex-start, $align: stretch, $gap: 0) {
+  display: flex;
+  flex-direction: $dir;
+  justify-content: $justify;
+  align-items: $align;
+  gap: $gap;
+}
+
+@mixin grid-cols($cols: 1, $gap: fn.space(4)) {
+  display: grid;
+  grid-template-columns: repeat($cols, minmax(0, 1fr));
+  gap: $gap;
+}
+
+@mixin text-style($size, $lh: 1.5, $weight: 400) {
+  font-size: $size;
+  line-height: $lh;
+  font-weight: $weight;
+}
+
+@mixin focus-ring($clr: v.$color-accent) {
+  outline: v.$border-thick solid $clr;
+  outline-offset: fn.rem(2);
+}
+
+@mixin transition($props...) {
+  transition-property: $props;
+  transition-duration: map.get(v.$duration, base);
+  transition-timing-function: v.$easing;
+}
+
+// Bonus #9: Custom 12-column flexbox grid mixins with configurable gutters
+@mixin row($gutter: v.$gutter-md) {
+  display: flex;
+  flex-wrap: wrap;
+  margin-inline: -#{math.div($gutter, 2)};
+  row-gap: $gutter;
+}
+
+@mixin col($span, $total: 12, $gutter: v.$gutter-md) {
+  flex: 0 0 math.percentage(math.div($span, $total));
+  max-width: math.percentage(math.div($span, $total));
+  padding-inline: math.div($gutter, 2);
+}

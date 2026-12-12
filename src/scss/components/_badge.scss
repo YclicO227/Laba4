@@ -1,0 +1,17 @@
+@use '../abstracts' as *;
+
+.badge {
+  @include flex(row, center, center, rem(6));
+  @include text-style(rem(14), 1.43, 600);
+
+  display: inline-flex;
+  padding: space(1) space(3);
+  border-radius: $radius-pill;
+  background-color: $color-accent-soft;
+  color: $color-accent;
+
+  &--success {
+    background-color: $color-success-soft;
+    color: $color-success;
+  }
+}

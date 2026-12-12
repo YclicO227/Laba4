@@ -1,0 +1,13 @@
+@use '../abstracts' as *;
+
+:root {
+  --color-surface: #{$color-surface};
+  --color-surface-alt: #{$color-surface-alt};
+  --color-text: #{$color-text};
+  --color-text-muted: #{$color-text-muted};
+  --color-accent: #{$color-accent};
+  --color-accent-hover: #{$color-accent-hover};
+  --color-border: #{$color-border};
+  --color-error: #{$color-error};
+  --color-success: #{$color-success};
+}

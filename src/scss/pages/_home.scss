@@ -1,0 +1,129 @@
+@use '../abstracts' as *;
+
+.hero {
+  padding-block: space(8);
+
+  @include media-up(lg) {
+    padding-block: space(12);
+  }
+
+  &__inner {
+    @include container;
+    @include flex(column, flex-start, stretch, space(8));
+
+    @include media-up(lg) {
+      display: grid;
+      grid-template-columns: 7fr 5fr;
+      align-items: center;
+      gap: space(10);
+    }
+  }
+
+  &__content {
+    @include flex(column, flex-start, flex-start, space(4));
+  }
+
+  &__title {
+    @include text-style(rem(28), 1.2, 700);
+
+    @include media-up(md) {
+      font-size: rem(34);
+    }
+
+    @include media-up(lg) {
+      font-size: rem(40);
+    }
+  }
+
+  &__lead {
+    @include text-style(rem(16), 1.5, 400);
+
+    color: $color-text-muted;
+    max-width: rem(620);
+  }
+
+  &__search {
+    @include flex(column, flex-start, stretch, space(3));
+
+    width: 100%;
+    margin-top: space(2);
+
+    @include media-up(md) {
+      @include flex(row, flex-start, flex-end, space(3));
+    }
+  }
+
+  &__search-input {
+    flex: 1 1 auto;
+  }
+
+  &__img {
+    width: 100%;
+    height: auto;
+    border-radius: $radius-md;
+    border: $border-thin solid $color-border;
+    box-shadow: $shadow-md;
+  }
+}
+
+.metrics {
+  padding-bottom: space(6);
+
+  &__inner {
+    @include container;
+  }
+
+  &__list {
+    @include grid-cols(1, space(4));
+
+    @include media-up(md) {
+      @include grid-cols(3, space(6));
+    }
+  }
+
+  &__card {
+    @include flex(column, flex-start, flex-start, space(1));
+
+    padding: space(5);
+    background-color: $color-surface-alt;
+    border: $border-thin solid $color-border;
+    border-radius: $radius-md;
+  }
+
+  &__value {
+    @include text-style(rem(24), 1.25, 700);
+
+    color: $color-accent;
+  }
+
+  &__label {
+    @include text-style(rem(14), 1.43, 400);
+
+    color: $color-text-muted;
+  }
+}
+
+.featured {
+  padding-block: space(8);
+
+  &__inner {
+    @include container;
+    @include flex(column, flex-start, stretch, space(6));
+  }
+
+  &__head {
+    @include flex(column, flex-start, flex-start, space(3));
+
+    @include media-up(md) {
+      @include flex(row, space-between, center, space(4));
+    }
+  }
+
+  &__title {
+    @include text-style(rem(24), 1.25, 700);
+
+    @include media-up(lg) {
+      font-size: rem(30);
+    }
+  }
+}

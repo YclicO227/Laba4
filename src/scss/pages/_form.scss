@@ -1,0 +1,111 @@
+@use '../abstracts' as *;
+
+.filters {
+  @include flex(column, flex-start, stretch, space(4));
+
+  padding: space(5);
+  background-color: $color-surface-alt;
+  border: $border-thin solid $color-border;
+  border-radius: $radius-md;
+
+  &__actions {
+    @include flex(row, flex-start, center, space(3));
+
+    flex-wrap: wrap;
+  }
+}
+
+.form-layout {
+  @include flex(column, flex-start, stretch, space(6));
+
+  @include media-up(lg) {
+    display: grid;
+    grid-template-columns: 4fr 8fr;
+    align-items: start;
+    gap: space(6);
+  }
+}
+
+.info-box {
+  @include flex(column, flex-start, flex-start, space(3));
+
+  padding: space(6);
+  background-color: $color-surface-alt;
+  border: $border-thin solid $color-border;
+  border-radius: $radius-md;
+
+  &__title {
+    @include text-style(rem(22), 1.27, 700);
+  }
+
+  &__text {
+    color: $color-text-muted;
+  }
+
+  &__list {
+    padding-left: space(4);
+    margin: 0;
+    color: $color-text;
+  }
+}
+
+.apply-form {
+  @include flex(column, flex-start, stretch, space(6));
+
+  padding: space(5);
+  background-color: $color-surface-alt;
+  border: $border-thin solid $color-border;
+  border-radius: $radius-md;
+
+  @include media-up(md) {
+    padding: space(8);
+  }
+
+  &__fieldset {
+    @include flex(column, flex-start, stretch, space(4));
+
+    padding: 0;
+    border: 0;
+  }
+
+  &__legend {
+    @include text-style(rem(20), 1.3, 700);
+
+    margin-bottom: space(3);
+  }
+
+  &__grid {
+    @include grid-cols(1, space(4));
+
+    @include media-up(md) {
+      @include grid-cols(2, space(5));
+    }
+  }
+
+  &__footer {
+    @include flex(column, flex-start, stretch, space(3));
+
+    padding-top: space(4);
+    border-top: $border-thin solid $color-border;
+
+    @include media-up(md) {
+      @include flex(row, space-between, center, space(4));
+    }
+  }
+
+  &__status {
+    @include text-style(rem(16), 1.5, 600);
+
+    color: $color-success;
+
+    &--error {
+      color: $color-error;
+    }
+  }
+
+  &__buttons {
+    @include flex(row, flex-end, center, space(3));
+
+    flex-wrap: wrap;
+  }
+}

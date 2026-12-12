@@ -1,0 +1,30 @@
+@use '../abstracts' as *;
+
+// Additional Part #7: Print stylesheet
+@media print {
+  .header,
+  .footer,
+  .nav,
+  .filters,
+  .pagination,
+  .skip-link {
+    display: none !important;
+  }
+
+  body {
+    background-color: $color-print-bg;
+    color: $color-print-fg;
+    font-size: 11pt;
+  }
+
+  a[href^='http']::after {
+    content: ' (' attr(href) ')';
+    font-size: 9pt;
+  }
+
+  .card,
+  .details-card {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+}

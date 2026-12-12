@@ -1,0 +1,53 @@
+@use '../abstracts' as *;
+
+.input {
+  @include flex(column, flex-start, stretch, rem(6));
+
+  width: 100%;
+
+  &__label {
+    @include text-style(rem(14), 1.43, 600);
+
+    color: $color-text;
+  }
+
+  &__field {
+    @include text-style(rem(16), 1.5, 400);
+    @include transition(border-color, box-shadow);
+
+    min-height: rem(48);
+    width: 100%;
+    padding: space(3) rem(14);
+    border: $border-thin solid $color-text-muted;
+    border-radius: $radius-sm;
+    background-color: $color-surface-alt;
+    color: $color-text;
+
+    &::placeholder {
+      color: $color-text-muted;
+    }
+
+    &:focus-visible {
+      @include focus-ring;
+
+      border-color: $color-accent;
+    }
+
+    &[aria-invalid='true'] {
+      border-color: $color-error;
+      border-width: $border-thick;
+    }
+
+    &--textarea {
+      min-height: rem(120);
+      resize: vertical;
+    }
+  }
+
+  &__error {
+    @include text-style(rem(14), 1.43, 400);
+
+    color: $color-error;
+    min-height: rem(20);
+  }
+}
